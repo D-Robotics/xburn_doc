@@ -156,6 +156,14 @@ const config = {
         indexName: process.env.ALGOLIA_INDEX_NAME || "xburn_doc",
         contextualSearch: true,
         searchPagePath: "search",
+        // 本站无结果时给一条「在全部手册中搜索」，落到资料中心（联邦索引覆盖 18 个站）。
+        getMissingResultsUrl: ({ query }) => {
+          const isEn =
+            typeof window !== "undefined" &&
+            /\/en(\/|$)/.test(window.location.pathname);
+          const base = isEn ? "/rdk_doc_center/en/" : "/rdk_doc_center/";
+          return `${base}?q=${encodeURIComponent(query || "")}`;
+        },
       },
       prism: {
         theme: prismThemes.github,
