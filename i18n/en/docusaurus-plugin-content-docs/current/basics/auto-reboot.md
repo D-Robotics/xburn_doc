@@ -9,7 +9,7 @@ XBurn provides two settings under **Settings → Advanced**: **Auto-reboot after
 
 ## Auto-reboot after flashing
 
-- **When enabled**: after flashing completes, XBurn sends a fastboot command to reboot the device into normal boot mode.
+- **When enabled**: after flashing completes, XBurn sends a Fastboot command to reboot the device into normal boot mode.
 - **When disabled**: after flashing completes, the device stays in flashing mode. You need to manually power it off, switch back to normal boot mode, and power it on again.
 
 ### Recommended to enable

@@ -13,10 +13,10 @@ description: "eMMC / UFS / NAND / NVMe 四种介质与区域模型，miniboot_fl
 
 | 介质 | 性质 | 对应型号 | 烧录 | 备份 |
 | ---- | ---- | -------- | ---- | ---- |
-| eMMC | 板载 | RDK S100 | ✅ | ✅ |
-| UFS | 板载 | RDK S600 | ✅ | ✅ |
-| NAND | 板载 | RDK X5 | ✅ | ❌ |
-| NVMe | M.2 扩展 | RDK S600、RDK S100（4.1.0 及以上） | ✅ | ✅ |
+| eMMC | 板载 | RDK S100 | 支持 | 支持 |
+| UFS | 板载 | RDK S600 | 支持 | 支持 |
+| NAND | 板载 | RDK X5 | 支持 | 不支持 |
+| NVMe | M.2 扩展 | RDK S600、RDK S100（4.1.0 及以上） | 支持 | 支持 |
 
 除上述介质外，部分型号还有一块独立的基础启动区域 `miniboot_flash`，含 HSM/MCU0、BL31/U-Boot 等启动组件——它比系统镜像更底层，烧全镜像会一并覆盖它，也可单独烧录只更新 Bootloader 而不重刷整盘。其物理位置因型号而异：S100/S600 在 NOR Flash，RDK X5 在板载 NAND。
 
@@ -28,7 +28,7 @@ description: "eMMC / UFS / NAND / NVMe 四种介质与区域模型，miniboot_fl
 | ---- | ---- | -------- | -------- |
 | miniboot_flash | 基础启动 | Bootloader 组件（HSM/MCU0、BL31/U-Boot） | 因设备型号而异 |
 | miniboot_emmc | 基础启动 | BL31/U-Boot 等 | eMMC |
-| emmc | 整盘 | 完整系统镜像（含 miniboot_emmc） | eMMC |
+| eMMC | 整盘 | 完整系统镜像（含 miniboot_emmc） | eMMC |
 | miniboot_ufs | 基础启动 | BL31/U-Boot 等 | UFS |
 | ufs | 整盘 | 完整系统镜像（含 miniboot_ufs） | UFS |
 | miniboot_nvme | 基础启动 | BL31/U-Boot 等 | NVMe |

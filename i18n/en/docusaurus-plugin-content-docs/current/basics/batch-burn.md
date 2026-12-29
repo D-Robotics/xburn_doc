@@ -30,5 +30,5 @@ Concurrent multi-device flashing requires adequate cables, hub, and power. Failu
 - **Flash in batches**: when the number of devices exceeds 4, flash in batches with ≤4 devices per batch.
 
 :::info Auto-reboot in batch scenarios
-During batch flashing, it is recommended to turn off [auto-reboot after flashing](./auto-reboot) to avoid one device rebooting on completion and affecting the flashing of other devices.
+During batch flashing, it is recommended to turn off [auto-reboot after flashing](./auto-reboot.md) to avoid one device rebooting on completion and affecting the flashing of other devices.
 :::
