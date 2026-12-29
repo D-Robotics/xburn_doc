@@ -21,9 +21,9 @@ description: "XBurn 工具的下载与安装（Windows/Linux/macOS）"
 
 **配置运行环境**（因系统而异）
 
-- [Windows 环境](./environment/windows-setup.md)
-- [Linux 环境](./environment/linux-setup.md)
-- [macOS 环境](./environment/mac-setup.md)
+- [Windows 环境](./environment/windows-setup)
+- [Linux 环境](./environment/linux-setup)
+- [macOS 环境](./environment/mac-setup)
 
 **烧录系统镜像**（各产品烧录文档）
 

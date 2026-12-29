@@ -37,11 +37,11 @@ Select the option that matches the device's actual model; otherwise incompatible
 
 Select how the device communicates with the PC: `USB` or `Serial+USB`. The product type determines the available connection types, and the connection type in turn determines the available download modes.
 
-For the description, combination rules, and available download modes of connection types, see [Connection types and download modes](./download-modes.md).
+For the description, combination rules, and available download modes of connection types, see [Connection types and download modes](./download-modes).
 
 ## Download mode
 
-XBurn automatically matches the available download modes based on the selected connection type. For the modes and selection per model, see [Connection types and download modes](./download-modes.md).
+XBurn automatically matches the available download modes based on the selected connection type. For the modes and selection per model, see [Connection types and download modes](./download-modes).
 
 ## Storage media
 
@@ -66,4 +66,4 @@ The following features are supported:
 - **Auto-reboot after flashing**: after flashing completes, the device automatically reboots into normal boot mode, saving manual power-off and switch operation.
 - **Check whether the device booted successfully**: after reboot, automatically check whether the device booted normally, saving manual power-on and inspection.
 
-See [Batch flashing](./batch-burn.md) and [Auto-reboot after flashing and boot check](./auto-reboot.md).
+See [Batch flashing](./batch-burn) and [Auto-reboot after flashing and boot check](./auto-reboot).
