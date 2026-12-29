@@ -21,9 +21,9 @@ After the tool is installed, prepare for flashing as follows:
 
 **Set up the runtime environment** (varies by OS)
 
-- [Windows environment](./environment/windows-setup.md)
-- [Linux environment](./environment/linux-setup.md)
-- [macOS environment](./environment/mac-setup.md)
+- [Windows environment](./environment/windows-setup)
+- [Linux environment](./environment/linux-setup)
+- [macOS environment](./environment/mac-setup)
 
 **Flash a system image** (per-product flashing docs)
 

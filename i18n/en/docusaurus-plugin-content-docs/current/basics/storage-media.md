@@ -13,10 +13,10 @@ In the table below, "flash" and "backup" both refer to the **region** granularit
 
 | Media | Nature | Models | Flash | Backup |
 | ----- | ------ | ------ |:-----:|:------:|
-| eMMC | Onboard | RDK S100 | Yes | Yes |
-| UFS | Onboard | RDK S600 | Yes | Yes |
-| NAND | Onboard | RDK X5 | Yes | No |
-| NVMe | M.2 expansion | RDK S600, RDK S100 (4.1.0 and later) | Yes | Yes |
+| eMMC | Onboard | RDK S100 | ✅ | ✅ |
+| UFS | Onboard | RDK S600 | ✅ | ✅ |
+| NAND | Onboard | RDK X5 | ✅ | ❌ |
+| NVMe | M.2 expansion | RDK S600, RDK S100 (4.1.0 and later) | ✅ | ✅ |
 
 In addition to the media above, some models have a separate base boot region, `miniboot_flash`, containing boot components such as HSM/MCU0 and BL31/U-Boot. It is more low-level than the system image: full-image flashing overwrites it as well, and you can also flash it alone to update only the Bootloader without reflashing the entire disk. Its physical location varies by model: on the S100/S600 it is on NOR Flash, and on the RDK X5 it is on the onboard NAND.
 
